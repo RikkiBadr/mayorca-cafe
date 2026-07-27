@@ -1,13 +1,13 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
-import { business } from "@/data/site";
+import { assetPath, business } from "@/data/site";
 
 export function Header() {
   const [open, setOpen] = useState(false);
   return <header className="site-header">
     <Link className="brand" href="/" aria-label="مايوركا كافيه - الرئيسية">
-      <img src="/images/mayorca-logo.webp" alt="" width="62" height="62" />
+      <img src={assetPath("/images/mayorca-logo.webp")} alt="" width="62" height="62" />
       <span><b>{business.name}</b><small>{business.englishName}</small></span>
     </Link>
     <button className="menu-toggle" type="button" aria-label={open ? "إغلاق القائمة" : "فتح القائمة"} aria-expanded={open} onClick={() => setOpen(!open)}><span/><span/></button>

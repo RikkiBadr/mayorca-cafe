@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { business, featuredItems, gallery } from "@/data/site";
+import { assetPath, business, featuredItems, gallery } from "@/data/site";
 
 export default function Home() {
   return <>
@@ -8,8 +8,8 @@ export default function Home() {
         <p>مساحتك الهادئة للقهوة، الحلو، والعمل — وكل لحظة تحب أن تطوّلها.</p>
         <div className="hero-actions"><Link className="button button-primary" href="/menu">استكشف القائمة</Link><a className="button button-ghost" href={business.phoneHref}>احجز طاولتك</a></div>
       </div>
-      <div className="hero-visual"><img className="hero-main-image" src="/images/gallery-interior-01.webp" alt="الجلسات الداخلية في مايوركا كافيه"/>
-        <div className="hero-detail-card"><img src="/images/gallery-coffee-desserts-05.webp" alt="قهوة وحلوى الفستق"/><span>لحظتك،<br/><b>على مزاجك.</b></span></div><span className="hero-stamp">EST. DAMASCUS</span>
+      <div className="hero-visual"><img className="hero-main-image" src={assetPath("/images/gallery-interior-01.webp")} alt="الجلسات الداخلية في مايوركا كافيه"/>
+        <div className="hero-detail-card"><img src={assetPath("/images/gallery-coffee-desserts-05.webp")} alt="قهوة وحلوى الفستق"/><span>لحظتك،<br/><b>على مزاجك.</b></span></div><span className="hero-stamp">EST. DAMASCUS</span>
       </div>
     </section>
     <section className="quick-info"><div><span>المكان</span><strong>{business.address}</strong></div><div><span>ساعات العمل</span><strong>{business.hours}</strong></div><div><span>للحجز والاستفسار</span><a href={business.phoneHref}>{business.phoneDisplay}</a></div><a className="round-link" href={business.mapUrl} target="_blank" rel="noreferrer" aria-label="افتح الموقع على الخريطة">↗</a></section>
