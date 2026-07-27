@@ -3,7 +3,7 @@ name: Deploy Mayorca Café to GitHub Pages
 on:
   push:
     branches:
-      - agent/initial-mayorca-demo
+      - main
   workflow_dispatch:
 
 permissions:
