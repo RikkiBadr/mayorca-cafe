@@ -1,7 +1,7 @@
 export const business = {
   name: "مايوركا كافيه",
   englishName: "Mayorca Caffe",
-  phoneDisplay: "0938 933 160",
+  phoneDisplay: "0938933160",
   phoneHref: "tel:+963938933160",
   hours: "يومياً من 9 صباحاً حتى 1 ليلاً",
   address: "دمشق، الشعلان، بجانب موقف نورا",
