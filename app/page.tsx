@@ -7,7 +7,6 @@ export default function Home() {
       <div className="hero-copy"><span className="eyebrow">قلب الشعلان · دمشق</span><h1>من أول قهوة<br/>لآخر حكاية.</h1>
         <p>مساحتك الهادئة للقهوة، الحلو، والعمل — وكل لحظة تحب أن تطوّلها.</p>
         <div className="hero-actions"><Link className="button button-primary" href="/menu">استكشف القائمة</Link><a className="button button-ghost" href={business.phoneHref}>احجز طاولتك</a></div>
-        <div className="hero-meta"><span>مفتوح اليوم</span><strong>9 صباحاً — 1 ليلاً</strong></div>
       </div>
       <div className="hero-visual"><img className="hero-main-image" src="/images/gallery-interior-01.webp" alt="الجلسات الداخلية في مايوركا كافيه"/>
         <div className="hero-detail-card"><img src="/images/gallery-coffee-desserts-05.webp" alt="قهوة وحلوى الفستق"/><span>لحظتك،<br/><b>على مزاجك.</b></span></div><span className="hero-stamp">EST. DAMASCUS</span>
